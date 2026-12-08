@@ -1,0 +1,174 @@
+{
+  "title": "Sportello pratiche al cittadino",
+  "description": "Consultazione delle richieste inviate, del loro stato di lavorazione e delle relative scadenze.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste allo sportello",
+      "description": "Elenco delle pratiche e aggiornamento sul loro avanzamento.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "8"
+        },
+        {
+          "label": "In istruttoria",
+          "value": "3"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "In scadenza",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-26041",
+          "Permesso per occupazione temporanea",
+          "In istruttoria",
+          "18/06/2026"
+        ],
+        [
+          "SP-26042",
+          "Iscrizione al servizio mensa",
+          "Ricevuta",
+          "20/06/2026"
+        ],
+        [
+          "SP-26043",
+          "Richiesta arredo urbano",
+          "In attesa",
+          "21/06/2026"
+        ],
+        [
+          "SP-26044",
+          "Concessione sala civica",
+          "In istruttoria",
+          "23/06/2026"
+        ],
+        [
+          "SP-26045",
+          "Ritiro tessera servizi",
+          "Completata",
+          "24/06/2026"
+        ],
+        [
+          "SP-26046",
+          "Autorizzazione accesso veicolare",
+          "In attesa",
+          "25/06/2026"
+        ],
+        [
+          "SP-26047",
+          "Iscrizione attività estiva",
+          "In istruttoria",
+          "27/06/2026"
+        ],
+        [
+          "SP-26048",
+          "Richiesta manutenzione area verde",
+          "Ricevuta",
+          "29/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "scadenze",
+      "title": "Scadenze e attività",
+      "description": "Pratiche ordinate per data utile e prossima attività prevista.",
+      "metrics": [
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "4"
+        },
+        {
+          "label": "Attività da completare",
+          "value": "3"
+        },
+        {
+          "label": "Pratiche completate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Prossima attività",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-26041",
+          "Permesso per occupazione temporanea",
+          "Verifica documentazione",
+          "18/06/2026"
+        ],
+        [
+          "SP-26042",
+          "Iscrizione al servizio mensa",
+          "Conferma dati",
+          "20/06/2026"
+        ],
+        [
+          "SP-26043",
+          "Richiesta arredo urbano",
+          "Valutazione tecnica",
+          "21/06/2026"
+        ],
+        [
+          "SP-26044",
+          "Concessione sala civica",
+          "Verifica disponibilità",
+          "23/06/2026"
+        ],
+        [
+          "SP-26045",
+          "Ritiro tessera servizi",
+          "Consegna tessera",
+          "24/06/2026"
+        ],
+        [
+          "SP-26046",
+          "Autorizzazione accesso veicolare",
+          "Esame della richiesta",
+          "25/06/2026"
+        ],
+        [
+          "SP-26047",
+          "Iscrizione attività estiva",
+          "Conferma iscrizione",
+          "27/06/2026"
+        ],
+        [
+          "SP-26048",
+          "Richiesta manutenzione area verde",
+          "Assegnazione intervento",
+          "29/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Prossima attività",
+        "Scadenza"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
